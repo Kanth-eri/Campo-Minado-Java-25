@@ -1,7 +1,7 @@
 import javax.swing.*;
 
-public class campoMinado;
-    <GamePanel> void main() {
+public class campoMinado {
+    void main() {
         JFrame janela = new JFrame("Campo Minado");
         GamePanel gamePanel = new GamePanel();
         janela.add(gamePanel);
@@ -9,4 +9,5 @@ public class campoMinado;
         janela.setResizable(false);
         janela.pack();
         janela.setVisible(true);
+    }
 }
